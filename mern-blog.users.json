@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "689da2ed0c32f9979a245e6d"
+  },
+  "name": "Test User",
+  "email": "test@example.com",
+  "password": "$2b$10$y7uVYwB92qBCIeaeRtqv3uBjWqnTFx.kXf8elkw9f8UF0GPWp2GRC",
+  "createdAt": {
+    "$date": "2025-08-14T08:48:45.182Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:48:45.182Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a1f9db40cc7cef46bc608f"
+  },
+  "name": "Bhavleen Kaur",
+  "email": "bhavleen0102@gmail.com",
+  "password": "$2b$10$tLfCKZc/2HcatAif29xxROZl30idCrZOEYGarUIFZXeNju3sEKh6W",
+  "createdAt": {
+    "$date": "2025-08-17T15:48:43.386Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-17T15:48:43.386Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a3628ac3f35fd94ec63a2d"
+  },
+  "name": "Monika",
+  "email": "kaur.monika@gmail.com",
+  "password": "$2b$10$119Al9U13/t500AomJqKFOSOTlyb43JGYE/IX0v4lMyhj3Eoc86RC",
+  "createdAt": {
+    "$date": "2025-08-18T17:27:38.467Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T17:27:38.467Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a362ddc3f35fd94ec63a42"
+  },
+  "name": "Simran Kaur",
+  "email": "simran123@gmail.com",
+  "password": "$2b$10$M5Ck7e8p7.FvAW0Pe607tuJGg2xLhQynaSwg8oxlzbQ5qOJ6mTDnC",
+  "createdAt": {
+    "$date": "2025-08-18T17:29:01.221Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T17:29:01.221Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a3631ec3f35fd94ec63a57"
+  },
+  "name": "Prabhjot Singh",
+  "email": "psk@gmail.com",
+  "password": "$2b$10$q4p8ROlc7twyCxdiFbJ40uQPI9Xkhg3Oh2iYMQARETf9YDeySapei",
+  "createdAt": {
+    "$date": "2025-08-18T17:30:06.669Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T17:30:06.669Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a363b1c3f35fd94ec63a84"
+  },
+  "name": "Taranjeet Singh",
+  "email": "taranjeet.singh@gmail.com",
+  "password": "$2b$10$/ol6MV8bKENCvZdtIg002OSjTKZf0K4/Ds091fpe1u5iGxEMt3KN.",
+  "createdAt": {
+    "$date": "2025-08-18T17:32:33.849Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T17:32:33.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a3641bc3f35fd94ec63aa0"
+  },
+  "name": "Pallavi",
+  "email": "pal.gupta@gmail.com",
+  "password": "$2b$10$LKxI.8opXLb8bnL/yfLmBO6eCiy1cQGUwTONKTT6AAGRPWI6IHeu2",
+  "createdAt": {
+    "$date": "2025-08-18T17:34:19.840Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T17:34:19.840Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a36462c3f35fd94ec63ab5"
+  },
+  "name": "Abhishek Kumar",
+  "email": "ak@gmail.com",
+  "password": "$2b$10$czraL4CUZsRjSap5TqO4..Yp6WDF/BXMVzOhbVItaGqZwXsR/zvSm",
+  "createdAt": {
+    "$date": "2025-08-18T17:35:30.033Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T17:35:30.033Z"
+  },
+  "__v": 0
+}]
